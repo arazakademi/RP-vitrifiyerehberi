@@ -1,7 +1,7 @@
 ---
 baslik: "Banyo Stiline Göre Vitrifiye Rengi ve Yüzeyi Nasıl Seçilir? 5 Kriter"
 aciklama: "Vitrifiye rengi ve yüzeyi seçerken mat ya da parlak yüzeyin iz görünürlüğüne, armatür ve fayans uyumuna ve beyazın esnekliğine bakılır."
-tarih: 2026-12-11
+tarih: 2026-12-12
 kategori: "lavabolar"
 altKategori: "canak-lavabo"
 gorsel: "/images/posts/banyo-stiline-gore-vitrifiye-rengi-yuzeyi-nasil-secilir-kapak.png"

@@ -1,7 +1,7 @@
 ---
 baslik: "Klozet Kapağı Neden Sallanır, Sararır ya da Çizilir? Ne Yapmalı"
 aciklama: "Sallanan klozet kapağı çoğu zaman vida sıkmakla düzelir; sararma, derin çizik ve çatlakta ise klozete uygun ölçüde yeni bir kapak gerekir."
-tarih: 2026-12-14
+tarih: 2026-12-15
 kategori: "klozet-ve-rezervuarlar"
 altKategori: "klozet-kapagi"
 gorsel: "/images/posts/klozet-kapagi-neden-sallanir-sararir-cizilir-kapak.png"

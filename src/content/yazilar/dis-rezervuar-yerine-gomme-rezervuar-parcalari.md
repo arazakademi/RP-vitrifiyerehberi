@@ -1,7 +1,7 @@
 ---
 baslik: "Dış Rezervuar Yerine Ne Kullanılır? Gömme Rezervuar, Kumanda Paneli ve Hazır Asma Klozet Seti"
 aciklama: "Dış rezervuar yerine gömme sisteme geçerken hangi parçalar gerekir? Gömme rezervuar, kumanda paneli ve hazır asma klozet setinin ne zaman mantıklı olduğu."
-tarih: 2026-12-14
+tarih: 2026-12-15
 kategori: "klozet-ve-rezervuarlar"
 altKategori: "gomme-rezervuar-ve-kumanda-paneli"
 gorsel: "/images/posts/dis-rezervuar-yerine-gomme-rezervuar-parcalari-kapak.jpg"

@@ -1,7 +1,7 @@
 ---
 baslik: "Çanak Lavabo mu Tezgah Altı Lavabo mu? Montajdan Temizliğe 6 Kriter"
 aciklama: "Çanak lavabo ve tezgah altı lavaboyu montaj, kullanım yüksekliği, temizlik, batarya, görünüm ve tezgah alanı açısından karşılaştırıyoruz."
-tarih: 2026-12-14
+tarih: 2026-12-15
 kategori: "lavabolar"
 altKategori: "canak-lavabo"
 gorsel: "/images/posts/canak-lavabo-mu-tezgah-alti-lavabo-mu-kapak.jpg"

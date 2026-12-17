@@ -1,7 +1,7 @@
 ---
 baslik: "Klozet Kapağı Neden Çarparak Kapanır? Yavaş Kapanma Bozulunca Ne Yapmalı"
 aciklama: "Yavaş kapanan klozet kapağı çarpıyorsa nedeni çoğunlukla yorulmuş amortisör, gevşek menteşe ya da yerine oturmamış tak-çıkar kapaktır."
-tarih: 2026-12-11
+tarih: 2026-12-13
 kategori: "klozet-ve-rezervuarlar"
 altKategori: "klozet-kapagi"
 gorsel: "/images/posts/klozet-kapagi-neden-carparak-kapanir-ne-yapmali-kapak.png"

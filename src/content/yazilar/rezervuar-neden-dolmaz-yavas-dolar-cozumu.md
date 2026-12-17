@@ -1,7 +1,7 @@
 ---
 baslik: "Rezervuar Neden Dolmaz ya da Yavaş Dolar? 5 Olası Neden ve Çözümü"
 aciklama: "Rezervuar dolmuyor ya da yavaş doluyorsa ara musluk, tıkalı süzgeç, düşük basınç, şamandıra ayarı ve yıpranmış doldurma valfi kontrol edilir."
-tarih: 2026-12-11
+tarih: 2026-12-12
 kategori: "klozet-ve-rezervuarlar"
 altKategori: "gomme-rezervuar-ve-kumanda-paneli"
 gorsel: "/images/posts/rezervuar-neden-dolmaz-yavas-dolar-cozumu-kapak.png"

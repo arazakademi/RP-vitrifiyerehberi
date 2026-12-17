@@ -1,7 +1,7 @@
 ---
 baslik: "Su Tasarrufu İçin Klozet ve Batarya Nasıl Seçilir? 5 Kriter"
 aciklama: "Su tasarrufu için çift basmalı ve start-stop iç takım, iki tuşlu kumanda paneli, fotoselli batarya ve el duşu seçiminde bakılacak kriterler."
-tarih: 2026-12-14
+tarih: 2026-12-15
 kategori: "klozet-ve-rezervuarlar"
 altKategori: "gomme-rezervuar-ve-kumanda-paneli"
 gorsel: "/images/posts/su-tasarrufu-icin-klozet-ve-batarya-nasil-secilir-kapak.jpg"

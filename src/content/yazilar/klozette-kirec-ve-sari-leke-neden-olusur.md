@@ -1,7 +1,7 @@
 ---
 baslik: "Klozette Kireç ve Sarı Leke Neden Oluşur? Nasıl Çözülür"
 aciklama: "Klozetteki kireç ve sarı leke su çizgisinde ve kanal altında birikir. Güvenli temizlik, sır yüzeyini koruma ve kanalsız klozetin farkı."
-tarih: 2026-12-14
+tarih: 2026-12-15
 kategori: "klozet-ve-rezervuarlar"
 altKategori: "asma-klozet"
 gorsel: "/images/posts/klozette-kirec-ve-sari-leke-neden-olusur-kapak.jpg"

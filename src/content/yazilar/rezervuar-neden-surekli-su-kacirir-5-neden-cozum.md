@@ -1,7 +1,7 @@
 ---
 baslik: "Rezervuar Neden Sürekli Su Kaçırır? Klozete Akan Suyun 5 Nedeni ve Çözümü"
 aciklama: "Rezervuar sürekli su kaçırıyorsa nedeni çoğunlukla conta, şamandıra ayarı ya da yorulmuş iç takımdır. Belirtiye göre neden ve güvenli çözüm."
-tarih: 2026-12-11
+tarih: 2026-12-12
 kategori: "klozet-ve-rezervuarlar"
 altKategori: "gomme-rezervuar-ve-kumanda-paneli"
 gorsel: "/images/posts/rezervuar-neden-surekli-su-kacirir-5-neden-cozum-kapak.jpg"

@@ -1,7 +1,7 @@
 ---
 baslik: "Çift Basmalı mı Tek Basmalı İç Takım mı? Rezervuar İçin 5 Kriterde Karşılaştırma"
 aciklama: "Çift basmalı ve tek basmalı iç takımı su kullanımı, kullanım kolaylığı, rezervuar uyumu, montaj ve bakım açısından karşılaştırıyoruz."
-tarih: 2026-12-14
+tarih: 2026-12-15
 kategori: "klozet-ve-rezervuarlar"
 altKategori: "rezervuar-ve-ic-takimlar"
 gorsel: "/images/posts/cift-basmali-mi-tek-basmali-ic-takim-mi-kapak.png"

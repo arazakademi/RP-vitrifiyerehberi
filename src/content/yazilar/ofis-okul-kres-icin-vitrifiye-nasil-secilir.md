@@ -1,7 +1,7 @@
 ---
 baslik: "Ofis, Okul ve Kreş Banyosu İçin Vitrifiye Nasıl Seçilir? 5 Kriter"
 aciklama: "Toplu kullanım alanlarında vitrifiye seçerken dayanıklılığa, fotoselli bataryaya, kanalsız klozete, çocuk ölçüsüne ve bakım kolaylığına bakılır."
-tarih: 2026-12-11
+tarih: 2026-12-12
 kategori: "lavabolar"
 altKategori: "ayakli-lavabo"
 gorsel: "/images/posts/ofis-okul-kres-icin-vitrifiye-nasil-secilir-kapak.png"
